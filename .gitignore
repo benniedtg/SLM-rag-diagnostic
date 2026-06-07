@@ -1,0 +1,21 @@
+  data/
+  configs/
+  tools/
+  .venv/
+  __pycache__/
+  *.pyc
+  *.pkl
+  *.log
+  .DS_Store
+  EOF
+git add src/ tests/ scripts/ pyproject/toml uv.lock
+git commit -m "feat: SLM RAG diagnostic — source, tests, mechanism analysis notebook
+
+  - src/slm_rag/: eval helpers (em_f1, nrs, refusal) + analysis module
+  - tests/: 6 passing unit tests for mechanism helpers
+  - scripts/: make_figures.py + generate_notebook.py
+  - notebooks/mechanism_analysis.ipynb: 26-cell mechanism analysis (5 sections)
+  - pyproject.toml / uv.lock: dependency spec"
+git branch -M main
+git push -u origin main
+scripts/
